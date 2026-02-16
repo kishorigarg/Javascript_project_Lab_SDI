@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>Welcome to web page</p>
+
+    <input type="text" id="name" />
+    <button onclick="showName()">Submit</button>
+
+    <p id="result"></p>
+
+    <button onclick="changeText()">Click</button>
+     <button id="btn">click me</button>
+    <p id="msg">click me to get the result</p>
+    <p id="text">Hover over me</p>
+   
+
+
+    <script>
+      function changeText() {
+        document.getElementById("msg").innerHTML = "Result : passssssss......";
+      }
+
+
+      function showName() {
+        let val = document.getElementById("name").value;
+        document.getElementById("result").innerHTML = val;
+      }
+
+      document.getElementById("btn").addEventListener("click", () => {
+        alert("Button clicked!");
+      });
+
+
+      let t = document.getElementById("text");
+      t.addEventListener("mouseover", () => {
+        t.style.color = "red";
+      });
+      t.addEventListener("mouseout", () => {
+        t.style.color = "black";
+      });
+    </script>
+  </body>
+</html>
